@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I’m Chetan.
 
-<!--
-**chetantodsam/chetantodsam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Developer focused on backend systems and clean architecture.
+I work primarily with Java and Spring Boot, building scalable, maintainable
+services used in real-world enterprise environments.
 
-Here are some ideas to get you started:
+I care about:
+- Clear system boundaries
+- Thoughtful API design
+- Performance-aware persistence
+- Code that is easy to reason about six months later
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Primary stack:
+Java • Spring Boot • Spring Security • REST APIs • JPA/Hibernate • SQL
+
+Currently building:
+A production-grade Java full-stack system with a strong backend core,
+designed with real-world constraints in mind.
+
+This profile documents how I think, design, and build.
